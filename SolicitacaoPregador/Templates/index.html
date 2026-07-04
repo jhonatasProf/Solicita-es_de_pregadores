@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solicitação de Pregador</title>
+</head>
+
+<body>
+
+<h2>Solicitação de Pregador</h2>
+
+<form method="POST">
+
+    <label>Nome:</label><br>
+    <input type="text" name="nome" required><br><br>
+
+    <label>Cargo:</label><br>
+    <input type="text" name="cargo" required><br><br>
+
+    <label>Congregação:</label><br>
+    <input type="text" name="congregacao" required><br><br>
+
+    <label>Evento:</label><br>
+    <input type="text" name="evento" required><br><br>
+
+    <label>Tipo do Evento:</label><br>
+    <select name="tipo" required>
+        <option value="">Selecione...</option>
+        <option value="Culto Especial">Culto Especial</option>
+        <option value="Congresso">Congresso</option>
+        <option value="EBF">EBF</option>
+        <option value="Conferência">Conferência</option>
+    </select>
+
+    <br><br>
+
+    <label>Data:</label><br>
+    <input type="date" name="data" required><br><br>
+
+    <label>Horário:</label><br>
+    <input type="time" name="horario" required><br><br>
+
+    <label>Local:</label><br>
+    <input type="text" name="local" required><br><br>
+
+    <label>Pregador:</label><br>
+    <input type="text" name="pregador" required><br><br>
+
+    <label>Cidade:</label><br>
+    <input type="text" name="cidade" required><br><br>
+
+    <label>Igreja:</label><br>
+    <input type="text" name="igreja" required><br><br>
+
+    <label>Pastor:</label><br>
+    <input type="text" name="pastor" required><br><br>
+
+    <label>Telefone:</label><br>
+    <input type="text" name="telefone" required><br><br>
+
+    <button type="submit">Gerar Documento</button>
+
+</form>
+
+</body>
+</html>
